@@ -4,11 +4,12 @@ Welcome to the rms-discovery-service!
 </strong>
 </h1>
 
-```
+# Notes
 Please note that at the time of writing this, the most up-to-date 
 development branch is pre-dev. This may be changed to the dev branch
 by the time our application is passed on to the next batch.
-
+# Deployment
+```
 To deploy this application locally, you will need to first boot:
    config-service
 using mvn spring-boot:run.
