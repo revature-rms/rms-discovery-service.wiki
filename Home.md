@@ -22,4 +22,4 @@ Instructions for booting the rms-discovery-service using Git Bash:
 ```
 
 **Created: 6/19/2020** <br>
-**Updated 6/19/2020**
+**Updated 6/24/2020**
